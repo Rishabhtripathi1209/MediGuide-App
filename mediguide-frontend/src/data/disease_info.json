@@ -1,0 +1,62 @@
+{
+  "Nail_psoriasis": {
+    "treatment": "Topical corticosteroids, vitamin D analogs, phototherapy.",
+    "do": [
+      "Keep nails trimmed and clean",
+      "Moisturize nails regularly",
+      "Use gloves when working with water"
+    ],
+    "dont": [
+      "Avoid nail trauma",
+      "Avoid aggressive manicuring",
+      "Don't peel off nail layers"
+    ]
+  },
+  "Vitiligo": {
+    "treatment": "Topical corticosteroids, light therapy, depigmentation, camouflage.",
+    "do": [
+      "Use sunscreen regularly",
+      "Seek psychological support if needed"
+    ],
+    "dont": [
+      "Avoid excessive sun exposure",
+      "Avoid self-medication"
+    ]
+  },
+  "Eczema": {
+    "treatment": "Topical steroids, moisturizers, antihistamines.",
+    "do": [
+      "Keep skin moisturized",
+      "Use mild soap",
+      "Wear soft cotton clothing"
+    ],
+    "dont": [
+      "Don’t scratch affected area",
+      "Avoid hot showers",
+      "Avoid allergens"
+    ]
+  },
+  "Ringworm": {
+    "treatment": "Topical antifungals, oral antifungals in severe cases.",
+    "do": [
+      "Keep area clean and dry",
+      "Change clothes daily",
+      "Disinfect infected items"
+    ],
+    "dont": [
+      "Avoid sharing towels/clothes",
+      "Don’t touch or scratch lesions"
+    ]
+  },
+  "Melanoma": {
+    "treatment": "Surgical removal, immunotherapy, radiation therapy.",
+    "do": [
+      "Perform skin checks regularly",
+      "Seek early evaluation for skin changes"
+    ],
+    "dont": [
+      "Ignore new or changing moles",
+      "Delay dermatological evaluation"
+    ]
+  }
+}
